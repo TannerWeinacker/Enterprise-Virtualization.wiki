@@ -17,8 +17,15 @@ https://super-ipmiX.cyber.local where X is your given number
 ![install success](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/e91ec1ea68163cac847603f1c2a729492c39e386/ESXi_install_success.PNG)
 * Now you will need to select the drive that you want this VMware installed on, select the smaller of the two drives
 ![drive selection](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/e91ec1ea68163cac847603f1c2a729492c39e386/ESXi_drive_selection.PNG)
-
-
+* Go through the installer, select the defaults as you go
+* Once installed, unplug the Virtual media from the Virtual Storage when complete.
+![remove install media](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/e91ec1ea68163cac847603f1c2a729492c39e386/Removing_installation_media.PNG)
+* Reboot the box and you should see a DHCP address from Foster
+![esxi dhcp](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/e91ec1ea68163cac847603f1c2a729492c39e386/ESXi_DHCP.PNG)
+* Now you will want to customize the system to give it a static address and direct it to the correct DNS
+![esxi ipv4](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/e91ec1ea68163cac847603f1c2a729492c39e386/ESXi_IPv4.PNG)
+![esxi network apply](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/e91ec1ea68163cac847603f1c2a729492c39e386/ESXi_network_apply.PNG)
+* Once the settings are correctly configured like above, make sure to apply!
 
 ### Configuring DataStores
 
