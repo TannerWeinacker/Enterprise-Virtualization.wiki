@@ -1,3 +1,12 @@
+## Reflection
+
+### ESXi Configuration
+
+### Configuring DataStores
+
+### Configuring vSwitches
+
+### Configuring pfsense
 
 
 Console Redirection
