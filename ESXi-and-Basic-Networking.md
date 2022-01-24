@@ -10,6 +10,14 @@ https://super-ipmiX.cyber.local where X is your given number
 ![esxi java applet](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/0f22fcbcca89f74defb81cc68b798f8ea7cbadeb/ESXi_java_applet.PNG)
 * Once you see the console above, click 'virtual media' > 'virtual storage' and a menu like this should appear
 ![esxi virtual storage](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/e91ec1ea68163cac847603f1c2a729492c39e386/esxi_virtual_storage.PNG)
+* From here you will want to select the file type as ISO and select the wanted file, in this case, you will want it to be the 'VMware-VMvisor-Installer-7.0.0' Once that is selected, click the plugin and ok option.
+## VMWare installer
+* If done correctly, reboot the machine and press F11 on the virtual keyboard to bring up the boot selection, pick the UEFI Virtual CDROM and boot the installer
+![UEFI CDROM Select](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/e91ec1ea68163cac847603f1c2a729492c39e386/UEFI_CDROM_Select.PNG)
+![install success](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/e91ec1ea68163cac847603f1c2a729492c39e386/ESXi_install_success.PNG)
+* Now you will need to select the drive that you want this VMware installed on, select the smaller of the two drives
+![drive selection](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/e91ec1ea68163cac847603f1c2a729492c39e386/ESXi_drive_selection.PNG)
+
 
 
 ### Configuring DataStores
