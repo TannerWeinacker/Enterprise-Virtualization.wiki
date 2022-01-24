@@ -1,6 +1,16 @@
 ## Reflection
+In this week's lab, I went through and set up ESXi on a SuperMicro Server, configured data stores, created internal virtual networks, and configured a firewall and management system. This was all done on a Champlain College physical server located on campus. The objective of this lab was to gain familiarity with ESXi and deploy basic services. I did not experience any difficulties with this lab other than the normal misconfigured address here and there. 
 
-### ESXi Configuration
+### ESXi Installation/Configuration
+* Log onto the SuperMicro server using the following address
+https://super-ipmiX.cyber.local where X is your given number
+* Use the provided login credentials
+#### Once Logged in
+* Select 'Remote Control' > 'Console Redirection' > 'Launch Console' This will download a java applet that will allow you to have a remote console on your system
+![esxi java applet](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/0f22fcbcca89f74defb81cc68b798f8ea7cbadeb/ESXi_java_applet.PNG)
+* Once you see the console above, click 'virtual media' > 'virtual storage' and a menu like this should appear
+![esxi virtual storage](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/e91ec1ea68163cac847603f1c2a729492c39e386/esxi_virtual_storage.PNG)
+
 
 ### Configuring DataStores
 
