@@ -15,4 +15,17 @@
 * From there find the data-stores 2 directory and then the ISOS
 * Now do a wget from https://192.168.3.110/ISOFILE
 ## Active Directory Setup
+* Start Server Manager, go to local server and assign the Ip Address, netmask, gateway, and DNS. If prompted to be discoverable select yes.
+* Change Computer name to ad350-tanner, you can do so by going to "system" or properties from "this pc" and change the hostname
+* Next select the manage menu and select "Add Roles and Features"
+* When prompted for server roles select "Active Directory Domain Services" and "DNS"
+* When promoting this server to a domain controller add a new forest named "tanner.local"
+* After reboot go to the DNS manager, go to tanner.local and create a "New Host(A or AAAA) enter names and addresses for all of the machines so far and the vcenter machine
+* Select Reverse Lookup Zones and create a new zone. Create it for 10.0.17 and one for 192.168.3
+* To update the PTR go back to the host that was just made and uncheck and recheck update associated pointer. 
+* Exit the DNS manager and go to the AD DS and select "Active Directory Users and Computers" 
+* Create an admin user using the naming scheme "yourname-adm" and add it to the enterprise and domain admin groups
+### Changing DNS server on mgmt
+* remember to change the dns address and the domain name to 10.0.17.4 and yourname.local
+## Installing Vcenter
 
