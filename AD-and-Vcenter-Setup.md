@@ -29,3 +29,10 @@
 * remember to change the dns address and the domain name to 10.0.17.4 and yourname.local
 ## Installing Vcenter
 
+## Updating Vsphere
+* Login will be administrator@vsphere.local and whatever password was chosen
+* Check for updates using the "CDRom + URL"
+* Once the update is chosen, in this case, we are using version 7.0.3.00100
+* Click stage and update
+* It is important to note that the vcenter version should be equal to or newer than the ESXi host
+
