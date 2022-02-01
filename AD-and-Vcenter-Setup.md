@@ -1,5 +1,5 @@
 # Reflection
-
+For this week, we were tasked with installing, updating, and configuring an Active Directory server and Vcenter. Going through the lab, I had minimal problems, other than my management system was unable to communicate with the DNS server properly for an extended period of time. The solution was none other than re-entering the DNS records. Once that was complete, the management system updated and was able to see the correct addresses with the hostnames given. Updating and installing took up the majority of time in this lab, if I were to do something differently, it would be to allow myself ample time for these updates. (I did not take the warning with enough weight)
 ## Installing the ISOs
 * First we will need to enable ssh on ESXi
 ### Enabling ssh on ESXi
