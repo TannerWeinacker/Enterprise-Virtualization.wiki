@@ -25,6 +25,8 @@ For this week, we were tasked with installing, updating, and configuring an Acti
 * To update the PTR go back to the host that was just made and uncheck and recheck update associated pointer. 
 * Exit the DNS manager and go to the AD DS and select "Active Directory Users and Computers" 
 * Create an admin user using the naming scheme "yourname-adm" and add it to the enterprise and domain admin groups
+## Changing time to NTP
+* use the following command "w32tm /config /manualpeerlist:pool.ntp.org /syncfromflags:MANUAL /update"
 ### Changing DNS server on mgmt
 * remember to change the dns address and the domain name to 10.0.17.4 and yourname.local
 ## Installing Vcenter
