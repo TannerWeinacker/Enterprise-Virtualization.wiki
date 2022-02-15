@@ -54,4 +54,6 @@ def vmName(content, vimtype, filter):
 ### Reading from a file
 * Opening a file in python is written as follows `open("file.txt", "r")`
 * To read a specific file line `print(file1.readline(9))`
-* To read a read from a file `print(file1.read)`
+* To read a read from a file `print(file1.read)
+# Sources
+* https://github.com/vmware/pyvmomi-community-samples/tree/master/samples
