@@ -37,4 +37,8 @@ For this week, we were tasked with installing, updating, and configuring an Acti
 * Once the update is chosen, in this case, we are using version 7.0.3.00100
 * Click stage and update
 * It is important to note that the vcenter version should be equal to or newer than the ESXi host
+## Installing Vmware tools
+* Mount the drive and copy the .tar.gz file to desktop or wherever
+* unzip it by using the following command `tar xzvf filename.tar.gz`
+* go into the new directory that was created, and run the following command `sudo ./vmware-install.pl`
 
