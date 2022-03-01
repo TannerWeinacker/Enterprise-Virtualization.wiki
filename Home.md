@@ -4,3 +4,4 @@ Welcome to the Enterprise-Virtualization wiki!
 * [[ Nested Virtualization ]]
 * [[ pyvmomi ]]
 * [[ Creating Datastore in VM & managing roles ]]
+* [[ OpenStack ]]
