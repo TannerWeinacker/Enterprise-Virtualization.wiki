@@ -3,5 +3,6 @@ Welcome to the Enterprise-Virtualization wiki!
 * [[ AD and Vcenter Setup]]
 * [[ Nested Virtualization ]]
 * [[ pyvmomi ]]
+* [[ automation continued ]]
 * [[ Creating Datastore in VM & managing roles ]]
 * [[ OpenStack ]]
