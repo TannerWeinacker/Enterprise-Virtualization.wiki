@@ -1,0 +1,2 @@
+# Reflection
+I had a lot of trouble with this lab, I was unable to get the power on and change specs to work for through the script. After multiple hours of troubleshooting and testing, I still could not get it to work. I blame my own pride on this one, instead of reaching out for assistance, I waited until it was too late to submit it on time with the lab completely done. Once I waited, I felt ashamed to submit something unfinished. I attempted to work on it much more over the next week until I found myself in the same spot. All in all my hubris was my downfall. 
