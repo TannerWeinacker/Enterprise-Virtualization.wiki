@@ -15,3 +15,18 @@ To run microstack and append the OpenStack Client use this command `microstack.o
 To run commands without adding microstack. you will need to create an alias  
 `sudo snap alias mcirostack.openstack openstack`  
 Now you can run the command `openstack server list --all-projects`
+### SQL database
+**Get Root user password**  
+`sudo snap get microstack config.credentials.mysql-root-password`
+**Connect to MySQL interface**
+`sudo microstack.mysql -u root -p`
+### Message Queue Service
+**To interact with the message queue service**  
+`sudo microstack.rabbitmqctl list_queues`
+## Client
+For the client you will need to login to the dashboard and install the RC File  
+IMAGE  
+* Note: if you have an alias, you will need to get rid of it `sudo snap unalias openstack`
+
+**Now install the client**   
+`sudo snap install openstackclients`
