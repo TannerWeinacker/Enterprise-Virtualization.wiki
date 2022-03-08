@@ -10,6 +10,7 @@ Next you will want to initialize the microstack using `sudo microstack init --au
 Use the command `microstack.openstack image list`  
 This get the default image list
 #### Connecting to the instance
+` microstack launch cirros --name test`  
 `ssh -i /home/bojack/snap/microstack/common/.ssh/id_microstack cirros@10.20.20.199`
 #### Connecting to the cloud dashboard
 `sudo snap get microstack config.credentials.keystone-password`  
