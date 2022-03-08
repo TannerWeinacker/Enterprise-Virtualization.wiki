@@ -6,3 +6,4 @@ Welcome to the Enterprise-Virtualization wiki!
 * [[ automation continued ]]
 * [[ Creating Datastore in VM & managing roles ]]
 * [[ OpenStack ]]
+* [[ OpenStack Continued ]]
