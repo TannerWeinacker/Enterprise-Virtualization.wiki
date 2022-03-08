@@ -95,3 +95,56 @@ IMGAE
 
 ### Managing flavors through dashboard
 Navigate to Admin -> Compute -> Flavors and click the Create Flavor button on the right  
+
+# Identities
+### Manage domains
+**Create a new domain**  
+`openstack --insecure domain create --description "My domain" mydomain`  
+
+**Verify domain list**  
+`openstack --insecure domain list`  
+
+**Create domain user and role**  
+`openstack --insecure user create --domain mydomain --password admin admin`  
+`openstack --insecure role add --domain mydomain --user-domain mydomain --user admin admin` 
+
+**Enable Multi-Domain Support**  
+`sudo bash -c 'cat > /var/snap/microstack/common/etc/horizon/local_settings.d/_10_enable_multidomain_support.py' << EOF  `
+>OPENSTACK_KEYSTONE_MULTIDOMAIN_SUPPORT = True  
+>EOF   
+
+**Restart microstack.horizon**  
+`sudo snap restart microstack.horizon-uwsgi`
+
+### Managing Roles
+`openstack --insecure role create _member_`  
+IMAGE  
+
+### Managing Projects
+`openstack --insecure project create --domain mydomain myproject `  
+`openstack --insecure project list --domain mydomain`  
+IMAGE
+
+### Mange Users and Groups
+**User**  
+`openstack --insecure user create --domain mydomain --password mypassword myuser`  
+IMAGE  
+
+**Groups**  
+`openstack --insecure group create --domain mydomain mygroup`  
+IMGAE  
+
+### Managing Membership and Assignments
+**Add user to group**  
+`openstack --insecure group add user --group-domain mydomain --user-domain mydomain mygroup myuser`  
+
+**Add role to group on a project **  
+`openstack --insecure role add --project myproject --project-domain mydomain --group mygroup member`
+
+**Assigning Roles**
+`openstack --insecure role add --project myproject --project-domain mydomain --user admin --user-domain mydomain member`  
+`openstack --insecure role add --project myproject --project-domain mydomain --user admin --user-domain mydomain admin`   
+**Download the myproject RC file**  
+Move and Change the filename to admin-openrc.sh  
+`mv ~/Downloads/myproject-openrc.sh ~/Downloads/admin-openrc.sh`  
+Rerun the source command on the RC file, enter in the admin password set (In this tutorial it was set as admin)
