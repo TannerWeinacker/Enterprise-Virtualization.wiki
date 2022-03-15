@@ -86,8 +86,7 @@ Image list command `openstack --insecure image list`
 
 ### Manage images through the OpenStack dashboard
 Navigate to Admin -> Compute -> Images and click the Create Image button on the right:  
-### Final Output on Dashboard
-IMAGE
+
 ### Managing Flavors
 `openstack --insecure flavor create --ram 1024 --disk 10 --vcpus 1 myflavor`
 To list all of the flavors `openstack --insecure flavor list`  
