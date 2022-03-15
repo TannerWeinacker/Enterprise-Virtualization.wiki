@@ -138,13 +138,87 @@ IMGAE
 **Add user to group**  
 `openstack --insecure group add user --group-domain mydomain --user-domain mydomain mygroup myuser`  
 
-**Add role to group on a project **  
+**Add role to group on a project**  
 `openstack --insecure role add --project myproject --project-domain mydomain --group mygroup member`
 
-**Assigning Roles**
+**Assigning Roles**  
 `openstack --insecure role add --project myproject --project-domain mydomain --user admin --user-domain mydomain member`  
 `openstack --insecure role add --project myproject --project-domain mydomain --user admin --user-domain mydomain admin`   
+
 **Download the myproject RC file**  
 Move and Change the filename to admin-openrc.sh  
 `mv ~/Downloads/myproject-openrc.sh ~/Downloads/admin-openrc.sh`  
 Rerun the source command on the RC file, enter in the admin password set (In this tutorial it was set as admin)
+
+### Create a key pair
+`openstack --insecure keypair create --private-key ~/Downloads/mykeypair.pem --type ssh mykeypair`  
+`openstack --insecure keypair list`  
+
+### To add a user
+* Download the rc while logged into myuser  
+`source ~/Downloads/myproject-openrc.sh`
+
+###  Networking
+**To Display network topology**  
+Projects > Network > Network Topology  
+
+**To create a network**  
+`openstack --insecure network create mynetwork`  
+List the networks by `openstack --insecure network list`  
+
+**To create a subnet**  
+`Openstack --insecure subnet create --network mynetwork --subnet-range 192.168.0.0/24 --allocation-pool start=192.168.0.101,end=192.168.0.200 --dns-nameserver 8.8.8.8 mysubnet`  
+To list the subnets `openstack --insecure subnet list`   
+
+**Manage Routers**  
+`openstack --insecure router create myrouter`  
+
+**Set external network as a gateway**  
+`openstack --insecure router set --external-gateway external myrouter`  
+
+** Attach the router to subnet**  
+`openstack --insecure router add subnet myrouter mysubnet`  
+
+**Managing floating IPs**  
+`openstack --insecure floating ip create external`  
+IMAGE
+
+**Managing Security Group**  
+`openstack --insecure security group create mysecuritygroup`
+IMAGE
+
+**Adding a rule**  
+`openstack --insecure security group rule create --remote-ip 0.0.0.0/0 --dst-port 22:22 --protocol tcp --ingress mysecuritygroup`  
+
+### Instances
+**Launching an Instance**  
+`openstack --insecure server create --flavor myflavor --image 20.04 --network mynetwork --key-name mykeypair --min 2 --max 2 myinstance`  
+
+**Associate Flowing IP**
+`IP=$(openstack --insecure floating ip list | tail -n 2 | head -n 1 | awk '{print $4}')`  
+`openstack --insecure server add floating ip myinstance-1 $IP`
+
+**Attaching Security Group**
+`chmod 0400 ~/Downloads/mykeypair.pem`  
+`openstack --insecure server add security group myinstance-1 mysecuritygroup`  
+
+`IP=$(openstack --insecure floating ip list | tail -n 2 | head -n 1 | awk '{print $4}')`  
+
+
+`ssh -i ~/Downloads/mykeypair.pem -o StrictHostKeyChecking=no ubuntu@$IP`
+IMAGE
+
+**Deleting an instance**  
+`openstack --insecure server delete myinstance-2`  
+
+### Teardown
+`sudo snap stop microstack
+sudo snap remove --purge microstack
+sudo snap remove --purge openstackclients
+rm -rf ~/snap/microstack/
+rm -rf ~/snap/openstackclients/
+sudo reboot`
+ 
+### If open stack is having an issue
+`sudo systemctl restart snap.microstack.horizon-uwsgi`   
+`sudo systemctl restart snap.microstack.*`  
