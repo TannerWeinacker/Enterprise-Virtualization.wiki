@@ -34,10 +34,10 @@ IMAGE
 # Services
 ### List OpenStack Services
 `openstack --insecure catalog list`
-IMAGE
+![InseucreList](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/c9d86b6680f72244b7e18e2ab370f116adc7d9de/insecure_catalog_list.PNG)
 ### List OpenStack User List
 `openstack --insecure user list`
-IMAGE
+![userlist](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/c9d86b6680f72244b7e18e2ab370f116adc7d9de/user_list.PNG)
 ### Other services
 > openstack --insecure image list
 > openstack --insecure network list
@@ -82,7 +82,7 @@ IMAGE
 `openstack --insecure image create --disk-format qcow2 --min-disk 8 --min-ram 512 --file ~/Downloads/focal-server-cloudimg-amd64-disk-kvm.img --public 20.04`
 IMage  
 Image list command `openstack --insecure image list`
-IMAGE
+![imagelist](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/c9d86b6680f72244b7e18e2ab370f116adc7d9de/image_list_dashboard.PNG)
 
 ### Manage images through the OpenStack dashboard
 Navigate to Admin -> Compute -> Images and click the Create Image button on the right:  
@@ -91,7 +91,7 @@ IMAGE
 ### Managing Flavors
 `openstack --insecure flavor create --ram 1024 --disk 10 --vcpus 1 myflavor`
 To list all of the flavors `openstack --insecure flavor list`  
-IMGAE  
+![Flavor](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/c9d86b6680f72244b7e18e2ab370f116adc7d9de/flavor_create.PNG)
 
 ### Managing flavors through dashboard
 Navigate to Admin -> Compute -> Flavors and click the Create Flavor button on the right  
@@ -123,16 +123,16 @@ IMAGE
 ### Managing Projects
 `openstack --insecure project create --domain mydomain myproject `  
 `openstack --insecure project list --domain mydomain`  
-IMAGE
+![Projectlist](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/c9d86b6680f72244b7e18e2ab370f116adc7d9de/list_projects.PNG)
 
 ### Mange Users and Groups
 **User**  
 `openstack --insecure user create --domain mydomain --password mypassword myuser`  
-IMAGE  
+![user](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/c9d86b6680f72244b7e18e2ab370f116adc7d9de/user_domain_and_role.PNG)
 
 **Groups**  
 `openstack --insecure group create --domain mydomain mygroup`  
-IMGAE  
+![Group](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/c9d86b6680f72244b7e18e2ab370f116adc7d9de/group_list.PNG)
 
 ### Managing Membership and Assignments
 **Add user to group**  
@@ -165,34 +165,41 @@ Projects > Network > Network Topology
 **To create a network**  
 `openstack --insecure network create mynetwork`  
 List the networks by `openstack --insecure network list`  
+![Network](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/c9d86b6680f72244b7e18e2ab370f116adc7d9de/network.png)
 
 **To create a subnet**  
 `Openstack --insecure subnet create --network mynetwork --subnet-range 192.168.0.0/24 --allocation-pool start=192.168.0.101,end=192.168.0.200 --dns-nameserver 8.8.8.8 mysubnet`  
 To list the subnets `openstack --insecure subnet list`   
+![subnet](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/c9d86b6680f72244b7e18e2ab370f116adc7d9de/subnet.png)
+
 
 **Manage Routers**  
 `openstack --insecure router create myrouter`  
+![router](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/c9d86b6680f72244b7e18e2ab370f116adc7d9de/router.png)
 
 **Set external network as a gateway**  
 `openstack --insecure router set --external-gateway external myrouter`  
 
 ** Attach the router to subnet**  
 `openstack --insecure router add subnet myrouter mysubnet`  
+![Subnet](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/c9d86b6680f72244b7e18e2ab370f116adc7d9de/subnet.png)
 
 **Managing floating IPs**  
 `openstack --insecure floating ip create external`  
-IMAGE
+![floatingip](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/c9d86b6680f72244b7e18e2ab370f116adc7d9de/floatinIP.png)
 
 **Managing Security Group**  
 `openstack --insecure security group create mysecuritygroup`
-IMAGE
+![securitygroup](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/c9d86b6680f72244b7e18e2ab370f116adc7d9de/securitygroup.png)
 
 **Adding a rule**  
 `openstack --insecure security group rule create --remote-ip 0.0.0.0/0 --dst-port 22:22 --protocol tcp --ingress mysecuritygroup`  
+![grouprule](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/c9d86b6680f72244b7e18e2ab370f116adc7d9de/securitygrouprule.png)
 
 ### Instances
 **Launching an Instance**  
 `openstack --insecure server create --flavor myflavor --image 20.04 --network mynetwork --key-name mykeypair --min 2 --max 2 myinstance`  
+![instance](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/c9d86b6680f72244b7e18e2ab370f116adc7d9de/instance.png)
 
 **Associate Flowing IP**
 `IP=$(openstack --insecure floating ip list | tail -n 2 | head -n 1 | awk '{print $4}')`  
@@ -206,7 +213,7 @@ IMAGE
 
 
 `ssh -i ~/Downloads/mykeypair.pem -o StrictHostKeyChecking=no ubuntu@$IP`
-IMAGE
+![ssh](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/c9d86b6680f72244b7e18e2ab370f116adc7d9de/ssh.png)
 
 **Deleting an instance**  
 `openstack --insecure server delete myinstance-2`  
