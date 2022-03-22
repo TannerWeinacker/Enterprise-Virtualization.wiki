@@ -218,12 +218,12 @@ To list the subnets `openstack --insecure subnet list`
 `openstack --insecure server delete myinstance-2`  
 
 ### Teardown
-`sudo snap stop microstack  
-sudo snap remove --purge microstack  
-sudo snap remove --purge openstackclients  
-rm -rf ~/snap/microstack/  
-rm -rf ~/snap/openstackclients/  
-sudo reboot`
+`sudo snap stop microstack`  
+`sudo snap remove --purge microstack`  
+`sudo snap remove --purge openstackclients`  
+`rm -rf ~/snap/microstack/`  
+`rm -rf ~/snap/openstackclients/`  
+`sudo reboot`
  
 ### If open stack is having an issue
 `sudo systemctl restart snap.microstack.horizon-uwsgi`   
