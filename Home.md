@@ -7,3 +7,4 @@ Welcome to the Enterprise-Virtualization wiki!
 * [[ Creating Datastore in VM & managing roles ]]
 * [[ OpenStack ]]
 * [[ OpenStack Continued ]]
+* [[ OpenStack Config ]]
