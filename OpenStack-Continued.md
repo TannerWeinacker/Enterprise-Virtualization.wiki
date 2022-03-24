@@ -24,8 +24,7 @@ Now you can run the command `openstack server list --all-projects`
 **To interact with the message queue service**  
 `sudo microstack.rabbitmqctl list_queues`
 ### Client
-For the client you will need to login to the dashboard and install the RC File  
-IMAGE  
+For the client you will need to login to the dashboard and install the RC File    
 * Note: if you have an alias, you will need to get rid of it `sudo snap unalias openstack`
 
 **Now install the client**   
@@ -79,8 +78,8 @@ IMAGE
 
 # Managing Images
 ### Installing through command line
-`openstack --insecure image create --disk-format qcow2 --min-disk 8 --min-ram 512 --file ~/Downloads/focal-server-cloudimg-amd64-disk-kvm.img --public 20.04`
-IMage  
+`openstack --insecure image create --disk-format qcow2 --min-disk 8 --min-ram 512 --file ~/Downloads/focal-server-cloudimg-amd64-disk-kvm.img --public 20.04`  
+
 Image list command `openstack --insecure image list`
 ![imagelist](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/c9d86b6680f72244b7e18e2ab370f116adc7d9de/image_list_dashboard.PNG)
 
@@ -116,8 +115,8 @@ Navigate to Admin -> Compute -> Flavors and click the Create Flavor button on th
 `sudo snap restart microstack.horizon-uwsgi`
 
 ### Managing Roles
-`openstack --insecure role create _member_`  
-IMAGE  
+`openstack --insecure role create _member_`   
+ 
 
 ### Managing Projects
 `openstack --insecure project create --domain mydomain myproject `  
@@ -179,7 +178,7 @@ To list the subnets `openstack --insecure subnet list`
 **Set external network as a gateway**  
 `openstack --insecure router set --external-gateway external myrouter`  
 
-** Attach the router to subnet**  
+**Attach the router to subnet**  
 `openstack --insecure router add subnet myrouter mysubnet`  
 ![Subnet](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/c9d86b6680f72244b7e18e2ab370f116adc7d9de/subnet.png)
 
@@ -200,7 +199,7 @@ To list the subnets `openstack --insecure subnet list`
 `openstack --insecure server create --flavor myflavor --image 20.04 --network mynetwork --key-name mykeypair --min 2 --max 2 myinstance`  
 ![instance](https://github.com/TannerWeinacker/Enterprise-Virtualization/blob/c9d86b6680f72244b7e18e2ab370f116adc7d9de/instance.png)
 
-**Associate Flowing IP**
+**Associate Floating IP**
 `IP=$(openstack --insecure floating ip list | tail -n 2 | head -n 1 | awk '{print $4}')`  
 `openstack --insecure server add floating ip myinstance-1 $IP`
 
