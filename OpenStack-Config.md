@@ -12,4 +12,7 @@
 ## Create a new Security Group for sys350 that allows inbound SSH, ICMP, and RDP.
 ## Create instance
 source sys-350  
-`openstack --insecure server create --flavor sys350flavor --image cirros --network sys350 --key-name sys350 --min 1 --max 1 sys350-cirros`
+`openstack --insecure server create --flavor sys350flavor --image cirros --network sys350 --key-name sys350 --min 1 --max 1 sys350-cirros`  
+` openstack --insecure server add floating ip sys350-cirros 10.20.20.64`  
+`openstack --insecure server add security group sys350-cirros sys350-security`  
+
