@@ -18,4 +18,6 @@ source sys-350
 ## Floating IP
 `openstack --insecure floating ip create external`
 `openstack --insecure server add floating ip name $IP`
+## IP Forwarding
+`sysctl net.ipv4.ip_forward = 1`  
 
