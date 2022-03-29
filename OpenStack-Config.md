@@ -10,3 +10,6 @@
 `openstack --insecure router create sys350-router`
 `openstack --insecure router set --external-gateway external sys350-router`
 ## Create a new Security Group for sys350 that allows inbound SSH, ICMP, and RDP.
+## Create instance
+source sys-350  
+`openstack --insecure server create --flavor sys350flavor --image cirros --network sys350 --key-name sys350 --min 1 --max 1 sys350-cirros`
