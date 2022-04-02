@@ -8,3 +8,4 @@ Welcome to the Enterprise-Virtualization wiki!
 * [[ OpenStack ]]
 * [[ OpenStack Continued ]]
 * [[ OpenStack Config ]]
+* [[ OpenStack Windows Server ]]
