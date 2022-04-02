@@ -18,8 +18,8 @@ For this week, we needed to set up our environment. The items in our environment
 Once the router is created and added to the external gateway, the topology will look something like this  
 ![image](https://user-images.githubusercontent.com/70591825/161394503-075ab21e-d5e6-4815-bf8b-018c931a96ae.png)
 ## Create a new Security Group for sys350 that allows inbound SSH, ICMP, and RDP.
-For this step, I did this through the gui, I had some trouble setting the correct rules when using the command line.
-![image](https://user-images.githubusercontent.com/70591825/161394470-a91a917e-ad43-454f-9c7a-2507b1efa1d4.png)  
+For this step, I did this through the gui, I had some trouble setting the correct rules when using the command line.  
+![image](https://user-images.githubusercontent.com/70591825/161396062-9d49b1ca-5f94-4035-b337-bdfa0ea529c6.png)  
 
 ## Create instance
 When creating an istance, you may need to source the admin account in the project. _source sys-350.rc_  
