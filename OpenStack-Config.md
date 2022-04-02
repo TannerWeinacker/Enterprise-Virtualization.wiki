@@ -22,7 +22,7 @@ For this step, I did this through the gui, I had some trouble setting the correc
 ![image](https://user-images.githubusercontent.com/70591825/161394470-a91a917e-ad43-454f-9c7a-2507b1efa1d4.png)  
 
 ## Create instance
-source sys-350  
+When creating an istance, you may need to source the admin account in the project. _source sys-350.rc_  
 `openstack --insecure server create --flavor sys350flavor --image cirros --network sys350 --key-name sys350 --min 1 --max 1 sys350-cirros`  
 ` openstack --insecure server add floating ip sys350-cirros 10.20.20.64`  
 `openstack --insecure server add security group sys350-cirros sys350-security`  
