@@ -30,6 +30,7 @@ When creating an istance, you may need to source the admin account in the projec
 `openstack --insecure floating ip create external`  
 `openstack --insecure server add floating ip name $IP`  
 ![image](https://user-images.githubusercontent.com/70591825/161394535-935305d9-8362-4465-a38d-a2bc03aae0af.png)
-
+## Restarting microstack
+`sudo systemctl restart snap.microstack.*`  
 
 
