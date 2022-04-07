@@ -14,9 +14,9 @@
 ## Creating the Virtual Machine
 `virt-manager`  
 This will bring you into the virtual machine manager, from here select _Create a new virtual machine_  
-![image](https://user-images.githubusercontent.com/70591825/162289370-0d2f0cc8-2f77-40ac-9b97-b2559b64188c.png)
+![image](https://user-images.githubusercontent.com/70591825/162289370-0d2f0cc8-2f77-40ac-9b97-b2559b64188c.png)  
 Select the ISO and define the OS  
-Give it 4GB of memory and 2 CPUs and 30GB of space, select raw format, give it a name and check the box "Customize configuration before installing" 
+Give it 4GB of memory and 2 CPUs and 30GB of space, select raw format, give it a name and check the box "Customize configuration before installing"  
 ![image](https://user-images.githubusercontent.com/70591825/162290874-a945f6dc-f12e-4ad1-9457-d175f4143120.png)  
 
 Once you are in the install process, you will need to load a driver to install the OS on    
