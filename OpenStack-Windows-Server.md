@@ -1,4 +1,5 @@
 ## Reflection
+The image deployment was very similar to that in Vshpere. The creation of the VM using Virtual Machine Manager was a great experience, taking a VM and setting it up to be in a deployable state was a very straightforward and fun task. 
 ## Using Virtual Machine Manager
 
 *Installing Virtual Based Manager*  
