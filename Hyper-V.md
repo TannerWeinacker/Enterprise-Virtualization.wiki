@@ -1,3 +1,9 @@
+## Installing Hyper-V
+`Install-WindowsFeature -Name Hyper-V -IncludeManagementTools -Restart`  
+To se what features are installed  
+`Get-WindowsFeature -ComputerName <computer_name>`  
+Source: 
+https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v/get-started/install-the-hyper-v-role-on-windows-server
 ## Creating a virtual Switch
 **External**  
 `New-VMSwitch -name ExternalSwitch  -NetAdapterName Ethernet -AllowManagementOS $true`  
@@ -25,6 +31,12 @@
 *Configuring Network*  
 `New-NetNat -Name <NATOutsideName> -InternalIPInterfaceAddressPrefix <NAT subnet prefix>`  
 ![image](https://user-images.githubusercontent.com/70591825/162651607-03b73e61-db54-46f3-b427-7216795c8a9e.png)
+
+## Configuring Adapters
+The main one to look out for is the WAN. When creating an external adapter, you will want to make sure it is on the correct interface.
+![image](https://user-images.githubusercontent.com/70591825/162652747-a8288647-9b86-421c-8689-e110fba11fce.png)  
+In this example, the correct interface was I210 Connection #2. We can determine that by looking at our connection on the host machine. 
+![image](https://user-images.githubusercontent.com/70591825/162652819-88c1c86b-6504-4e58-9b3d-45e12345f84b.png)
 
 
 ## Installing WAC
