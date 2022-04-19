@@ -10,3 +10,4 @@ Welcome to the Enterprise-Virtualization wiki!
 * [[ OpenStack Config ]]
 * [[ OpenStack Windows Server ]]
 * [[ Hyper-V ]]
+* [[ Hyper-V Automation ]]
